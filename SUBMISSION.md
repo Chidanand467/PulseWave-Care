@@ -1,7 +1,7 @@
 # PulseWave-Care — Build 2036 Submission
 
 - **Event:** Build 2036, Hack2Skill × TiE Global Summit 2026, Indore
-- **Format:** Hybrid · Solo · Free
+- **Format:** Hybrid · Team PulseWave Care · Free
 - **Repo:** https://github.com/adarshpkoppad/PulseWave-Care
 - **Demo (30 seconds, no install):** `pulsewave/` — open `index.html`
   or `python3 -m http.server 8001` in that folder

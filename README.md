@@ -1,6 +1,6 @@
 # PulseWave-Care — Contactless Vitals & Care Monitoring
 
-**Build 2036 · Hack2Skill × TiE Global Summit 2026, Indore · Solo entry**
+**Build 2036 · Hack2Skill × TiE Global Summit 2026, Indore · Team PulseWave Care (Chidanand S Karennavar, Adarsh P Koppad)**
 
 > A nurse can't watch every bed, and an elderly person living alone can't
 > wear a monitor all day. PulseWave-Care watches over them through the
